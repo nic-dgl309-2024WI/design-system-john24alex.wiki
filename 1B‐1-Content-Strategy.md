@@ -92,6 +92,53 @@
 1. Use an ordered list for header and footer.
    - Use an unordered list within the ordered list to list the content for the header and footer.
 
+1. Header Content:
+
+ * About Us
+   - Our Story
+   - Meet the Team
+   - Sustainability Practices
+ * Products
+   - Plants
+   - Trees
+   - Gardening Supplies
+ * Gift Certificates
+ *  Gardening Tips
+   - Plant Care Guides
+   - Seasonal Tips
+ * Community
+   - Testimonials
+   - Blog
+   - Events
+ *  Contact
+   - Contact Information
+   - Customer Service
+
+
+2. Footer Content:
+ * Explore
+   - Home
+   - About Us
+   - Products
+ * Shop
+   - Plants and Trees
+   - Gardening Supplies
+ * Learn
+   - Gardening Tips
+   - Plant Care Guides
+   - Seasonal Tips
+   - Workshops
+ * Engage
+   - Testimonials
+   - Blog
+   - Social Media Links
+   - Newsletter Sign-up
+ * Support
+   - Contact Info
+   - FAQ
+   - Customer Feedback
+
+
 ### Page Name
 1. Use an ordered list to list the content in order that will appear on the page.
    - Create a list for each page of your website. Make sure you are including sub-pages (ie. subcategory pages of a product page or blog posts from a blog archive page).
