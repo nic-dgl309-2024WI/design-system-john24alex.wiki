@@ -23,12 +23,27 @@
 
 
 ### Tanya: ( Amateur Home Gardener )
-- Age: 27 years
-- Occupation: Part-time office clerk and full-time mom
-- Location: Comox
-- Interests: Gardening, DIY home projects and home design
-- Goals and needs: Make an attractive and fashionable home garden
+- **Age**: 27 years
+- **Occupation**: Part-time office clerk and full-time mom
+- **Location**: Comox
+- **Interests**: Gardening, DIY home projects and home design
+- **Goals and needs**: Make an attractive and fashionable home garden
+- **Frustrations**: lack of knowledge about plants and budget
+- **Tanya's story**: Tanya wants to give a special touch to her home because home design is her passion and she puts a great level of detail in every element in her home, now she wants to give more relevant details to her garden but she doesn't have much knowledge about it.
+
+
+### Nick Johnson  (New in gardening)
+- Age: 29
+- Occupation: Software Developer
+- Location: Downtown Apartment
+- Interests: Indoor Gardening, Technology, Travel
+- Goals: Get the information and plants he needs in a practical way.
 - Frustrations: lack of knowledge about plants and budget
+- Nick's story: Nick works in a home office so he spends a lot of his time at home and is looking to make his space more special in design and give it a touch of nature so he is looking to learn more about it.
+
+
+
+
 
 
 ## Need statements
