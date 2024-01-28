@@ -150,4 +150,49 @@
 7. Call to Action - Explore Our Collection
 
 
+### About Us
 
+1. Our Story
+ * Vision and mission
+ * Meet the Team
+2. Sustainability Practices
+ * Environmentally friendly practices
+ * Sustainability in gardening
+3. Our History
+4. Photo Gallery
+
+
+### Products
+1. Plants
+2. Trees
+3. Details of products
+4. Featured Products
+5. Sales
+6. Product Care Tips
+
+
+### Gift Certificates
+1. Gifts
+2. Guide on purchasing
+3. Terms and Conditions
+
+### Gardening Tips
+1. Plant Care Guides
+2. Seasonal Tips
+
+
+### Community
+1. Testimonials
+2. Blog
+ - List of content
+ - Detail of content
+3. Events
+
+### Contact
+1. Contact Information
+2. Customer Service
+
+### Support
+1. Contact Info
+2. FAQ
+3. Customer Feedback
