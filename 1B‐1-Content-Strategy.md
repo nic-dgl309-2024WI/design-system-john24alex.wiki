@@ -64,8 +64,27 @@
 
 
 ## Call to actions 
-- Create a CTA for every business goal.
-- Add any additional CTAs you might use (ie. Read more, Learn more).
+* Explore Our Garden 
+* Discover More
+* Start Your Garden Journey
+* Learn with Us
+* See Our Collection
+* Hear from Our Gardeners
+* Gift a Green Life
+* Join Our Community 
+* Grow with Us
+* Bring Nature Home
+* Plant Your Dreams 
+* Green Your World 
+* Become a Partner
+* Read more
+* Subscribe
+* Contact an expert
+* Buy green
+* Buy now
+* Follow us
+* Contact us
+
 
 ## Content outline
 
