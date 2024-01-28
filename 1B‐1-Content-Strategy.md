@@ -1,3 +1,5 @@
+
+
 # Outback Nursery Site Redesign
 
 ## Business goals
@@ -23,13 +25,13 @@
 
 
 ### Tanya: ( Amateur Home Gardener )
-- **Age**: 27 years
-- **Occupation**: Part-time office clerk and full-time mom
-- **Location**: Comox
-- **Interests**: Gardening, DIY home projects and home design
-- **Goals and needs**: Make an attractive and fashionable home garden
-- **Frustrations**: lack of knowledge about plants and budget
-- **Tanya's story**: Tanya wants to give a special touch to her home because home design is her passion and she puts a great level of detail in every element in her home, now she wants to give more relevant details to her garden but she doesn't have much knowledge about it.
+- Age: 27 years
+- Occupation: Part-time office clerk and full-time mom
+- Location: Comox
+- Interests: Gardening, DIY home projects and home design
+- Goals and needs: Make an attractive and fashionable home garden
+- Frustrations: lack of knowledge about plants and budget
+- Tanya's story: Tanya wants to give a special touch to her home because home design is her passion and she puts a great level of detail in every element in her home, now she wants to give more relevant details to her garden but she doesn't have much knowledge about it.
 
 
 ### Nick Johnson  (New in gardening)
@@ -42,13 +44,24 @@
 - Nick's story: Nick works in a home office so he spends a lot of his time at home and is looking to make his space more special in design and give it a touch of nature so he is looking to learn more about it.
 
 
+### Angelina (entrepreneur)
+- Age: 37 years old
+- Profession: Landscape Business 
+- Place of residence: Urban city
+- Interests: Landscaping and sustainable design
+- Goals: She wants to gather information that will support her new venture and has good suppliers.
+- Frustrations: Cannot find relevant information on potential suppliers on the Internet.
+- Angelina's story: Angelina has opted to venture into landscaping and therefore she is searching for rare plant species that will appeal to her customers and commendable suppliers. She appreciates suppliers which supply plants of high quality that are diverse and have an online portfolio.
 
 
 
 
 ## Need statements
-- Need statement for each user persona.
-- Make sure your need statement is properly formatted!
+
+- As an Amateur Home Gardener Tanya  needs a way to access easy-to-follow gardening guides and personalized plant recommendations so that she can successfully grow a variety of plants suited to her local climate and soil conditions.
+- As a New in gardening Nick needs a way to conveniently purchase and learn about low-maintenance, exotic indoor plants so that he can enhance his living and working space without affecting to his busy schedule. 
+- A Business landscaper like Angelina needs a way to source a diverse array of high-quality plants and a good provider so that she can meet the varied demands of his clients and increase her reputation for innovative landscaping designs.
+
 
 ## Call to actions 
 - Create a CTA for every business goal.
@@ -63,3 +76,5 @@
 ### Page Name
 1. Use an ordered list to list the content in order that will appear on the page.
    - Create a list for each page of your website. Make sure you are including sub-pages (ie. subcategory pages of a product page or blog posts from a blog archive page).
+
+
