@@ -139,8 +139,15 @@
    - Customer Feedback
 
 
-### Page Name
-1. Use an ordered list to list the content in order that will appear on the page.
-   - Create a list for each page of your website. Make sure you are including sub-pages (ie. subcategory pages of a product page or blog posts from a blog archive page).
+### Home page
+
+1. Banner Slider
+2. Introduction to Outback Nursery
+3. Featured Products or Plant Highlights
+4. Brief About Section
+5. Testimonials or Customer Reviews
+6. Blog Highlights
+7. Call to Action - Explore Our Collection
+
 
 
