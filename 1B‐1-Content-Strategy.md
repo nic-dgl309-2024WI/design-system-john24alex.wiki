@@ -90,7 +90,7 @@
 
 ### Universal content
 
-1. Header Content:
+**1. Header Content:**
 
  * About Us
    - Our Story
@@ -113,7 +113,7 @@
    - Customer Service
 
 
-2. Footer Content:
+**2. Footer Content:**
  * Explore
    - Home
    - About Us
