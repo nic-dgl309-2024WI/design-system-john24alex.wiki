@@ -89,8 +89,6 @@
 ## Content outline
 
 ### Universal content
-1. Use an ordered list for header and footer.
-   - Use an unordered list within the ordered list to list the content for the header and footer.
 
 1. Header Content:
 
