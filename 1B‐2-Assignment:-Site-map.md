@@ -4,4 +4,5 @@
 
 # Site Map high contrast
 
-<img width="1728" alt="Site Map High-Contrast" src="https://github.com/nic-dgl309-2024WI/design-system-john24alex/assets/4331340/9c471d0a-5b64-4e33-8109-c05675885fae">
+<img width="1728" alt="Site Map High-Contrast" src="https://github.com/nic-dgl309-2024WI/design-system-john24alex/assets/4331340/36864f40-7ae2-4bdd-aeb6-14bf5a3d6d05">
+
