@@ -11,3 +11,5 @@ Regarding the site map, give more detail in the modules with the information tha
 
 With respect to content strategy the call to actions should have more detail and not be so generic in this way they can be associated to the content of the page, adicinal validat in more detail any typographical or grammatical error.
 
+Finally the user persona should be more focus in the type of interest but with respect to the site category and also in the category of user.
+
