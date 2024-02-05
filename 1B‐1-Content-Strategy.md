@@ -15,7 +15,7 @@
 
 * Building brand identity and demonstrating expertise through testimonials or customer stories may enhance the degree of trust in the brand.
 
-* Integration with a gateway to enhance online processes for pre-sales services as well gift certificates sales. 
+* Integration with a gateway to enhance online processes for pre-sales services as well as gift certificate sales. 
 
 * Establish a social media strategy based on generating traffic to the website/product as well as other periodic content that is aimed at achieving engagement. 
 
@@ -31,7 +31,7 @@
 - Interests: Gardening, DIY home projects and home design
 - Goals and needs: Make an attractive and fashionable home garden
 - Frustrations: lack of knowledge about plants and budget
-- Tanya's story: Tanya wants to give a special touch to her home because home design is her passion and she puts a great level of detail in every element in her home, now she wants to give more relevant details to her garden but she doesn't have much knowledge about it.
+- Tanya's story: Tanya wants to give a special touch to her home because home design is her passion and she puts a great level of detail in every element of her home, now she wants to give more relevant details to her garden but she doesn't have much knowledge about it.
 
 
 ### Nick Johnson  (New in gardening)
@@ -39,7 +39,7 @@
 - Occupation: Software Developer
 - Location: Downtown Apartment
 - Interests: Indoor Gardening, Technology, Travel
-- Goals: Get the information and plants he needs in a practical way.
+- Goals: Get the information and plants he needs virtually.
 - Frustrations: lack of knowledge about plants and budget
 - Nick's story: Nick works in a home office so he spends a lot of his time at home and is looking to make his space more special in design and give it a touch of nature so he is looking to learn more about it.
 
@@ -58,8 +58,8 @@
 
 ## Need statements
 
-- As an Amateur Home Gardener Tanya  needs a way to access easy-to-follow gardening guides and personalized plant recommendations so that she can successfully grow a variety of plants suited to her local climate and soil conditions.
-- As a New in gardening Nick needs a way to conveniently purchase and learn about low-maintenance, exotic indoor plants so that he can enhance his living and working space without affecting to his busy schedule. 
+- As an Amateur Home Gardener Tanya needs a way to access easy-to-follow gardening guides and personalized plant recommendations so that she can successfully grow a variety of plants suited to her local climate and soil conditions.
+- As a New in gardening Nick needs a way to conveniently purchase and learn about low-maintenance, exotic indoor plants so that he can enhance his living and working space without affecting his busy schedule. 
 - A Business landscaper like Angelina needs a way to source a diverse array of high-quality plants and a good provider so that she can meet the varied demands of his clients and increase her reputation for innovative landscaping designs.
 
 
@@ -77,11 +77,10 @@
 * Plant Your Dreams 
 * Green Your World 
 * Become a Partner
-* Read more
-* Subscribe
+* Lear more
+* Subscribe 
 * Contact an expert
 * Buy green
-* Buy now
 * Follow us
 * Contact us
 
