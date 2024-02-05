@@ -6,3 +6,4 @@
 
 <img width="1728" alt="Site Map High-Contrast" src="https://github.com/nic-dgl309-2024WI/design-system-john24alex/assets/4331340/36864f40-7ae2-4bdd-aeb6-14bf5a3d6d05">
 
+
