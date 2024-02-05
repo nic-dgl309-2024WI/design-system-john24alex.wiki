@@ -20,17 +20,22 @@ Based on general feedback, I reviewed the content and detected some typo or spel
 ## Reflection
 
 **What did you learn?**
+<br>
 In terms of content always be more attentive to details, make a second or third revision of content trying to detect errors easy to correct, this will show a more professional level of my work.
 
 **What would you do differently?**
+<br>
 I would probably try to dedicate a little more time, content analysis is a task that depends a lot on how we manage to identify the actual content vs. the target brand and users.
 
-** Was anything unclear in the instructions?** 
+**Was anything unclear in the instructions?** 
+<br>
 The instructions are precise, no confusion on this part.
 
 
 **Did anything really ‘click’ for you in this part of your project?**
+<br>
 Site map, to organize the content so that the user can find it is a challenge that I have always liked.
 
-** How are you feeling about your project overall?**
+**How are you feeling about your project overall?**
+<br>
 It is very interesting this type of projects as it shows the logic and processes with which digital projects should work.
