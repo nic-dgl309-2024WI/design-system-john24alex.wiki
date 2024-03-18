@@ -8,7 +8,7 @@
 4. Design System presentation 
 
 ## Feedback
-Regarding the forma en como estaba usando BEN debo mejorar en la manera de nombrarslo en algunos casos y en la amenra de aplicarlos a los elementos del html para aprobechar todas las bondades del design system
+Regarding the way I was using BEN, I must improve in the way of name it in some cases and in the way of apply it to the HTML elements to take advantage of all the benefits of the design system.
 
 ## Revisions
 Based on general feedback, I reviewed the design system name convention fixed the issues, and started taking more analysis To apply the BEM convention  
