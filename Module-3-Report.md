@@ -8,26 +8,28 @@
 
 
 ## Feedback
-Regarding the forma en como estaba usando BEN debo mejorar en la manera de nombrarslo en algunos casos y en la amenra de aplicarlos a los elementos del html para aprobechar todas las bondades del design system
+
+About the design system the general feedback was focused on correcting the structure of spacing and containers since what was wanted was to show the list of styles applied for these purposes, as for the rest of the design system should adjust the spaces and add the name of the style, the color page requires re diagramming to display more content in less space giving more information about the colors. 
 
 ## Revisions
-Based on general feedback, I reviewed the design system name convention fixed the issues, and started taking more analysis To apply the BEM convention  
+
+Based on general feedback, I reviewed the design system diagrammed the color page, and generated a new structure for spacing and containers, as for the wireframes should put the information of the call to action and add a tab module or accordion for the home page, in addition, should reorganize the sections of the home and that they are aligned with the order of the nav bar.
 
 ## Reflection
 
 **What did you learn?**
 <br>
-- I learned that the design system can help to make the management of styles and properties more descriptive and in the future facilitate the management of styles, take care of the brand management at the digital level, and allow changes with greater security and ease.
-<br>
+
+- I learned about the design system which, when well organized, becomes a useful tool that avoids the generation of random style rules and streamlines the implementation process while helping to keep the design and brand management standardized.<br>
 
 **What would you do differently?**
 <br>
-- I would probably try to dedicate a little more time and also would think more carefully about the naming convention.
+- I would probably try to dedicate a little more time and also would think more carefully about the naming convention because when you have a long list of rules it could cause confusion.
 <br>
 
 **Was anything unclear in the instructions?** 
 <br>
-- The instructions were precise, no confusion on this part.
+- The instructions were precise, It would be nice to see an example or wireframes of the page structure to avoid mistakes.
 <br>
 
 **Did anything really ‘click’ for you in this part of your project?**
@@ -37,4 +39,4 @@ Based on general feedback, I reviewed the design system name convention fixed th
 
 **How are you feeling about your project overall?**
 <br>
-- It's nice to see that always we have to learn things that will Improve code readability, and  also facilitates collaboration between designers and developers 
+- It's nice to see that always we have to learn things that will Improve code readability and help in the future to organize the coding process.
