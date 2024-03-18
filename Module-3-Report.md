@@ -2,10 +2,10 @@
 
 ## Tasks
 
-1. Design System Home page
-2. Design System color page
-3. Design System Typography page
-4. Design System presentation 
+1. Design System Spacing.
+2. Design System Containers and Layout
+3. Wireframe Home
+
 
 ## Feedback
 Regarding the forma en como estaba usando BEN debo mejorar en la manera de nombrarslo en algunos casos y en la amenra de aplicarlos a los elementos del html para aprobechar todas las bondades del design system
