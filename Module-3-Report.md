@@ -13,7 +13,7 @@ About the design system the general feedback was focused on correcting the struc
 
 ## Revisions
 
-Based on general feedback, I reviewed the design system diagrammed the color page, and generated a new structure for spacing and containers, as for the wireframes should put the information of the call to action and add a tab module or accordion for the home page, in addition, should reorganize the sections of the home and that they are aligned with the order of the nav bar.
+Based on general feedback, I reviewed the design system re-diagrammed the color page, and generated a new structure for spacing and containers, as for the wireframes should put the information of the call to action and add a tab module or accordion for the home page, in addition, should reorganize the sections of the home and that they are aligned with the order of the nav bar.
 
 ## Reflection
 
