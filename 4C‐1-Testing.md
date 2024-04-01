@@ -1,7 +1,31 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing 
 
-* Navigation - do all of your links/buttons work? 
+* Navigation
+All 24 URLS were tested and worked correctly.
+
+> 1. design-system.html
+> 1. spacing.html
+> 1. hero.html
+> 1. colours.html
+> 1. about-me.html
+> 1. accordion.html
+> 1. footer.html
+> 1. typography.html
+> 1. forms.html
+> 1. breadcrumbs.html
+> 1. index.html
+> 1. list.html
+> 1. cards.html
+> 1. navbars.html
+> 1. images.html
+> 1. pagination.html
+> 1. carousel.html
+> 1. interactive.html
+> 1. containers.html
+> 1. feedback.html
+> 1. coming-soon.html
+
 * Recommended: https://validator.w3.org/checklink
 * Functionality - do your forms submit, do your modals close, do your hover states work consistently? (etc)
 * Content 
