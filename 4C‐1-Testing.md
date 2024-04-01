@@ -79,13 +79,16 @@ Final report Desktop
 
 ![Desktop Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Desktop.png)
 
+
 Final report Mobile
 
 ![Mobile Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Mobile.png)
 
+
 Speed Report
 
 ![Speed Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Pingdom.png)
+
 
 
 ###  Accessibility testing 
@@ -95,5 +98,8 @@ Before validation
 ![Before Wave validation](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/wave-before.png)
 
 
+
+
 After Validation
+
 ![Wave after](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/wave-after.png)
