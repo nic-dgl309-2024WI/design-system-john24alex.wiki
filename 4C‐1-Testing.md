@@ -72,14 +72,15 @@ Screenshot CSS
 
 Image before fix
 
-![SEO error validation](images/validation/seo-issue.png)
+![SEO error](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/seo-issue.png)
+
+
+Final report Mobile
+
+![Mobile Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Mobile.png)
 
 
 
-https://developer.chrome.com/docs/lighthouse/overview
-https://tools.pingdom.com/
-https://pagespeed.web.dev/
-Identify any changes you had to make to improve your performance - add a screenshot (‘after’)
 
 ###  Accessibility testing 
 Use an online tool of your choice for the evaluation of accessibility (‘before’)
