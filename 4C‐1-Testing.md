@@ -2,7 +2,6 @@
 ## Quality Assurance Testing 
 
 1. Navigation
-
 <br>
   All 24 URLs were tested and worked correctly.
 
