@@ -89,6 +89,12 @@ Speed Report
 
 
 ###  Accessibility testing 
-Use an online tool of your choice for the evaluation of accessibility (‘before’)
-Recommended: https://wave.webaim.org/
-Identify any changes you had to make to improve your accessibility - add a screenshot (‘after’)
+
+Before validation
+
+![Before Wave validation](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/wave-before.png)
+
+
+After Validation
+![After Validation](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/wave-after.png)
+
