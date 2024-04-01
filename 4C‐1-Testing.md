@@ -83,6 +83,10 @@ Final report Mobile
 
 ![Mobile Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Mobile.png)
 
+Speed Report
+
+![Speed Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Pingdom.png)
+
 
 ###  Accessibility testing 
 Use an online tool of your choice for the evaluation of accessibility (‘before’)
