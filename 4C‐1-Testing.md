@@ -40,26 +40,27 @@ All the buttons work correctly, the sliders and the contact form work and valida
 <br>
 
 * **Typos** - is your spelling correct throughout your product? :
-<br>
-      The validation of the content was performed and is according to each section and url of the pages.
+<br>    The validation of the content was performed and is according to each section and url of the pages.
 <br>
 
-* **Images** - are they accurately placed in relation to the page content? 
-<br>
-      All images are related to the content of the site.
+* **Images** - are they accurately placed about the page content? 
+<br>   All images are related to the content of the site.
 
-<br>
 
 * **Brand consistency** - are you using the same styles throughout the product? Is there consistency in how buttons, links, decorative elements, etc function and appear as the user moves throughout your product? 
-<br>
-     The UI is consistent and aligned to the design system and overall brand design proposed throughout all URLs.
+<br>   The UI is consistent and aligned to the design system and overall brand design proposed throughout all URLs.
 
 
 ## HTML and CSS code validation
 
-Add screenshots of both HTML and CSS validation (with any errors corrected) - before and after
-Recommended: https://validator.w3.org/
-Recommended: https://jigsaw.w3.org/css-validator/validator.html.en
+Screenshot HTML
+![HTML Validation](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/html-validation.png)
+
+<br> 
+
+Screenshot CSS
+![CSS Validation](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/css-validation.png)
+
 
 ## Performance testing 
 Use an online tool of your choice for the evaluation of page load speed, mobile responsiveness, and browser compatibility to ensure optimal user experience - add a screenshot (‘before’)
