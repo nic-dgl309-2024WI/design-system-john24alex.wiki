@@ -69,8 +69,12 @@ Screenshot CSS
 
 
 ## Performance testing 
-Use an online tool of your choice for the evaluation of page load speed, mobile responsiveness, and browser compatibility to ensure optimal user experience - add a screenshot (‘before’)
-Recommended (one of):
+
+Image before fix
+
+![SEO error validation](images/validation/seo-issue.png)
+
+
 
 https://developer.chrome.com/docs/lighthouse/overview
 https://tools.pingdom.com/
