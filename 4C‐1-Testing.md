@@ -35,13 +35,27 @@
 
 2. Functionality
 <br>
+All the buttons work correctly, the sliders and the contact form work and validate the information.
+<br>
 
-* Recommended: https://validator.w3.org/checklink
-* Functionality - do your forms submit, do your modals close, do your hover states work consistently? (etc)
-* Content 
-* Typos - is your spelling correct throughout your product?  
+3. Content
+<br>
+
+* Typos - is your spelling correct throughout your product? :
+<br>
+The validation of the content was performed and is according to each section and url of the pages.
+<br>
+
 * Images - are they accurately placed in relation to the page content? 
+<br>
+All images are related to the content of the site.
+
+<br>
+
 * Brand consistency - are you using the same styles throughout the product? Is there consistency in how buttons, links, decorative elements, etc function and appear as the user moves throughout your product? 
+<br>
+The UI is consistent and aligned to the design system and overall brand design proposed throughout all URLs.
+
 
 ## HTML and CSS code validation
 
