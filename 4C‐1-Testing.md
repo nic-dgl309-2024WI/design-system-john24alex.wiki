@@ -75,11 +75,13 @@ Image before fix
 ![SEO error](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/seo-issue.png)
 
 
+Final report Desktop
+
+![Desktop Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Desktop.png)
+
 Final report Mobile
 
 ![Mobile Report](https://github.com/nic-dgl309-2024WI/design-system-john24alex/blob/main/images/validation/Mobile.png)
-
-
 
 
 ###  Accessibility testing 
