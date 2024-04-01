@@ -2,7 +2,12 @@
 ## Quality Assurance Testing 
 
 1. Navigation
-All 24 URLS were tested and worked correctly.
+
+<br>
+  All 24 URLs were tested and worked correctly.
+
+<br>
+<br>
 
 > 1. design-system.html
 > 1. spacing.html
@@ -25,6 +30,12 @@ All 24 URLS were tested and worked correctly.
 > 1. containers.html
 > 1. feedback.html
 > 1. coming-soon.html
+
+<br>
+
+
+2. Functionality
+<br>
 
 * Recommended: https://validator.w3.org/checklink
 * Functionality - do your forms submit, do your modals close, do your hover states work consistently? (etc)
