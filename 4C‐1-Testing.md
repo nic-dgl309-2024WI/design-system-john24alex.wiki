@@ -1,7 +1,7 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing 
 
-1. * Navigation
+1. Navigation
 All 24 URLS were tested and worked correctly.
 
 > 1. design-system.html
