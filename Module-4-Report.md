@@ -31,19 +31,23 @@ I validated the feedback received and reorganized the contents appropriately to 
 
 ## Reflection
 
-**What did you learn? What would you do differently?**
-Organize the design system in a more structured way to be more consistent with BEM and better named.
+1. **What did you learn? What would you do differently?**
 
-**Was anything unclear in the instructions?**
-The instructions were clear, perhaps a bit extensive, and could lead to errors in the final product.
+> Organize the design system in a more structured way to be more consistent with BEM and better named.
 
-**Did anything really ‘click’ for you in this part of your project? **
-Understand how a well-structured design system can facilitate the process for both the implementation or modification of content without affecting the brand unit defined at the beginning.
+2. **Was anything unclear in the instructions?**
 
-**How are you feeling about your project overall? **
-It was quite good, I liked to see the why of things in terms of defining a design system. 
+>The instructions were clear, perhaps a bit extensive, and could lead to errors in the final product.
 
-**Any concerns?**
+3. **Did anything really ‘click’ for you in this part of your project?**
+
+>Understand how a well-structured design system can facilitate the process for both the implementation or modification of content without affecting the brand unit defined at the beginning.
+
+4. **How are you feeling about your project overall? **
+
+>It was quite good, I liked to see the why of things in terms of defining a design system. 
+
+5. **Any concerns?**
 
 ## Bonus Revisions
 
