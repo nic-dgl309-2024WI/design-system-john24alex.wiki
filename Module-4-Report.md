@@ -24,11 +24,10 @@
 > 1. Accessibility testing 
 
 ## Feedback
-Summarize the feedback that you received from your group during your last presentation. (Module 1: slides provided by  your instructor - that pertain to you specifically)
+Some aspects mentioned were related to the margin of the sidebar and some spaces in m]balnco that had no major objective, as for the wireframes should generate content that better defines the blocks and modules proposed and the hierarchy and organization of the nav bar and home page sections should be reorganized to give more importance to products.
 
 ## Revisions
-Explain the revisions completed on your project in response to the feedback you received.
-
+I validated the feedback received and reorganized the contents appropriately to give more relevance to products and content about tips, additionally, the contents and titles were defined according to the block clearly showing the purpose of each content, additionally, I adjusted a few margins of the sidebar to make them uniform and have consistency in each page.
 
 ## Reflection
 
