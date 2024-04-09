@@ -31,10 +31,26 @@ I validated the feedback received and reorganized the contents appropriately to 
 
 ## Reflection
 
-What did you learn? What would you do differently? Was anything unclear in the instructions? Did anything really ‘click’ for you in this part of your project? How are you feeling about your project overall? Any concerns?
+**What did you learn? What would you do differently?**
+Organize the design system in a more structured way to be more consistent with BEM and better named.
 
-## Bonus Revisions’
-For up to 10 additional marks on your overall grade, explain any changes you made to previous assignments to improve your project overall.
+**Was anything unclear in the instructions?**
+The instructions were clear, perhaps a bit extensive, and could lead to errors in the final product.
+
+**Did anything really ‘click’ for you in this part of your project? **
+Understand how a well-structured design system can facilitate the process for both the implementation or modification of content without affecting the brand unit defined at the beginning.
+
+**How are you feeling about your project overall? **
+It was quite good, I liked to see the why of things in terms of defining a design system. 
+
+**Any concerns?**
+
+## Bonus Revisions
+
+* I modified the design system to have the necessary utilities and styles to be self-sufficient without needing to modify the css later.
+* Enhance color contrasts to improve the accessibility score
+* I optimized the contents of each page so that each text and title made sense with the purpose of each url.
+
 
 
 
