@@ -7,7 +7,8 @@ Greetings, designers and developers! Welcome to the Outback Nursery Design Syste
 
 ### Documentation Website
 Dive into our comprehensive documentation website, your gateway to understanding and utilizing every facet of the Outback Nursery Design System. Here, you'll find the information you need for implementing the system across various digital and graphic design projects. Each aspect of the system, from colors to components to spacing, has its dedicated page, ensuring clarity and ease of use.
-h3: CSS Sheet
+
+### CSS Sheet
 
 Streamline your development process with our downloadable CSS sheet, meticulously crafted to align with the principles and aesthetics of Outback Nursery. Simply apply the provided classes from our documentation to HTML elements, and watch your designs come to life.
 
